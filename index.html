@@ -5,122 +5,177 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Adriano Song — About Me</title>
   <meta name="description" content="Senior iOS engineer. Brazil‑based, US‑timezone friendly. About me, experience, values, and how to get in touch." />
-  <meta name="color-scheme" content="light dark" />
-  <link rel="stylesheet" href="assets/css/cinema.css">
+  <meta name="theme-color" content="#f9fbff" />
+  <link rel="icon" href="assets/media/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+  <script defer src="assets/js/portfolio.js"></script>
 </head>
 <body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="apps" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+    <symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-1a7 6 0 0 1 14 0v1M16 4a4 4 0 0 1 0 8m2 3q4 1 4 6"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  </svg>
+  <a class="skip" href="#about">Skip to content</a>
   <header class="site">
     <div class="shell site-inner">
-      <div class="logo">Adriano Song</div>
-      <nav aria-label="Primary">
-        <a href="#about" aria-current="true">About</a>
+      <a href="#about" class="logo" aria-label="Adriano Song"><img src="assets/media/mark.svg" alt="" width="64" height="40"></a>
+      <nav id="nav" aria-label="Primary">
+        <a href="#about" aria-current="location">About</a>
         <a href="#work">Highlights</a>
         <a href="#recs">Recommendations</a>
         <a href="#community">Community</a>
         <a href="#contact">Contact</a>
       </nav>
-      <div class="grow"></div>
-      <a class="btn" href="https://br.linkedin.com/in/adriano-song-b5141624">LinkedIn</a>
+      <a class="social" href="https://br.linkedin.com/in/adriano-song-b5141624">LinkedIn <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+      <button class="toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav" hidden><svg class="icon" aria-hidden="true"><use href="#menu"/></svg><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
     </div>
   </header>
-
   <main>
-    <section class="shell hero" id="about">
-      <div class="intro"><h1>Adriano Song</h1><p class="role">Senior iOS Engineer</p>
-        <p class="location">Brazil → EST/PDT/PST friendly</p>
-        <p class="tag">Building thoughtful mobile experiences with modern iOS frameworks and tools.</p>
-        <div class="actions"><a class="btn primary" href="#work">See highlights</a><a class="btn" href="#contact">Get in touch</a></div>
+    <section class="hero" id="about" tabindex="-1" aria-labelledby="name">
+      <div class="shell hero-inner">
+        <div class="intro">
+          <p class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Brazil → EST/PDT/PST friendly</p>
+          <h1 id="name">Adriano Song</h1>
+          <p class="role">Senior iOS Engineer</p>
+          <p class="tag">Building thoughtful mobile experiences with modern iOS frameworks and tools.</p>
+          <div class="actions">
+            <a class="btn primary" href="#work">See highlights <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+            <a class="btn" href="#contact"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg> Get in touch</a>
+          </div>
+        </div>
+        <div class="stage">
+          <div class="diagram" aria-hidden="true">
+            <svg viewBox="0 0 600 600" fill="none">
+              <g stroke="currentColor">
+                <circle cx="300" cy="300" r="255" stroke-dasharray="4 7"/>
+                <circle cx="300" cy="300" r="220" opacity=".48"/>
+                <path d="M30 300h540M300 30v540" opacity=".55"/>
+                <path d="M53 104h14m-7-7v14m465 369h14m-7-7v14M63 465h12m-6-6v12m429-354h12m-6-6v12" stroke-width="2"/>
+              </g>
+              <g fill="currentColor">
+                <circle cx="45" cy="300" r="4"/><circle cx="555" cy="300" r="4"/>
+                <circle cx="300" cy="45" r="3"/><circle cx="300" cy="555" r="3"/>
+              </g>
+            </svg>
+            <div class="shadow"></div>
+            <div class="stack">
+              <img class="base" src="assets/media/swift-base.webp" alt="" width="1220" height="1220">
+              <img class="mid" src="assets/media/swift-mid.webp" alt="" width="1220" height="1220">
+              <img class="top" src="assets/media/swift-top.webp" alt="" width="1220" height="1220" fetchpriority="high">
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="stage" aria-hidden="true"><div class="phone"><div class="lens"></div><div class="screen"><video muted playsinline loop preload="none" poster="assets/media/player.jpg" ><source src="assets/media/player.mp4" type="video/mp4"><source src="assets/media/player.webm" type="video/webm"></video></div></div></div>
-      <button class="motion" type="button" aria-label="Pause animation" hidden>Ⅱ</button>
     </section>
 
-    
-
-    <section class="shell" id="work" aria-labelledby="work-title">
+    <section class="shell block" id="work" aria-labelledby="work-title">
       <h2 id="work-title" data-reveal>Selected highlights</h2>
-      <div class="grid cols-2">
-        <article class="card" data-reveal>
-          <h3>CNN: Live & Breaking News (iOS)</h3>
+      <div class="grid projects">
+        <article class="project cnn" data-reveal>
+          <div class="art" aria-hidden="true"><img src="assets/media/cnn.jpg" alt="" width="110" height="110"></div>
+          <h3 id="cnn-title">CNN: Live & Breaking News (iOS)</h3>
           <p class="muted">Contributed to the development and enhancement of CNN’s iOS application as a Senior iOS Engineer, with a primary focus on the Shorts video experience.</p>
-          <p><a href="https://apps.apple.com/br/app/cnn-live-breaking-news/id331786748">App Store</a></p>
+          <p><a id="cnn-link" aria-labelledby="cnn-title cnn-link" href="https://apps.apple.com/br/app/cnn-live-breaking-news/id331786748">App Store <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></p>
         </article>
-        <article class="card" data-reveal>
-          <h3>AAA: Auto Club App (iOS)</h3>
+        <article class="project aaa" data-reveal>
+          <div class="art" aria-hidden="true"><img src="assets/media/aaa.jpg" alt="" width="110" height="110"></div>
+          <h3 id="aaa-title">AAA: Auto Club App (iOS)</h3>
           <p class="muted">Collaborated on development of app new version. Focus on core experience, new features, old features portability, stability and accessibility, safe concurrency, and modern SwiftUI patterns.</p>
-          <p><a href="https://apps.apple.com/br/app/auto-club-app/id1094393125">App Store</a></p>
+          <p><a id="aaa-link" aria-labelledby="aaa-title aaa-link" href="https://apps.apple.com/br/app/auto-club-app/id1094393125">App Store <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></p>
         </article>
-        <article class="card" data-reveal>
-          <h3>FOX LOCAL: Live News & Weather (iOS)</h3>
+        <article class="project fox" data-reveal>
+          <div class="art" aria-hidden="true"><img src="assets/media/fox.jpg" alt="" width="110" height="110"></div>
+          <h3 id="fox-title">FOX LOCAL: Live News & Weather (iOS)</h3>
           <p class="muted">Collaborated on development of app new version. Focus on core experience, features, stability and accessibility, safe concurrency, and modern SwiftUI patterns.</p>
-          <p><a href="https://apps.apple.com/us/app/fox-local-live-news-weather/id6443995100">App Store</a></p>
+          <p><a id="fox-link" aria-labelledby="fox-title fox-link" href="https://apps.apple.com/us/app/fox-local-live-news-weather/id6443995100">App Store <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></p>
         </article>
-        <article class="card" data-reveal>
-          <h3>SiriusXM: Music, Sports & News (iOS, iPadOS, tvOS)</h3>
+        <article class="project sirius" data-reveal>
+          <div class="art" aria-hidden="true"><img src="assets/media/sirius.jpg" alt="" width="110" height="110"></div>
+          <h3 id="sirius-title">SiriusXM: Music, Sports & News (iOS, iPadOS, tvOS)</h3>
           <p class="muted">Collaborated on development of first version. Focus on features, stability and accessibility, safe concurrency, and modern SwiftUI patterns.</p>
-          <p><a href="https://apps.apple.com/us/app/siriusxm-music-sports-news/id317951436">App Store</a></p>
+          <p><a id="sirius-link" aria-labelledby="sirius-title sirius-link" href="https://apps.apple.com/us/app/siriusxm-music-sports-news/id317951436">App Store <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></p>
         </article>
       </div>
     </section>
 
-    <section class="shell" aria-labelledby="exp-title">
-      <h2 id="exp-title" data-reveal>Experience snapshot</h2>
-      <div class="bio"><img src="images/profile.png" alt="Portrait of Adriano Song" loading="lazy"><p>With over a decade of software development experience—and ten years of specialized expertise in iOS—I help deliver cutting-edge client projects with seamless collaboration across US time zones (9–5 EST, PDT or PST). Based in Brazil, I bring both technical depth and flexible availability to global teams.</p></div><div class="grid cols-3">
-        <article class="card" data-reveal>
-          <h3>Platforms & Focus</h3>
-          <p class="muted">iOS (SwiftUI, Combine, async/await), iPadOS, tvOS; modular architecture, design systems, accessibility, performance.</p>
-        </article>
-        <article class="card" data-reveal>
-          <h3>Domains</h3>
-          <p class="muted">Banking & Fintech, Telco, Retail/Loyalty, Health, Insurance, Streaming. Enterprise‑grade reliability at scale.</p>
-        </article>
-        <article class="card" data-reveal>
-          <h3>Collaboration</h3>
-          <p class="muted">Brazil‑based with EST/PDT/PST overlap. Remote‑first communication, crisp documentation, async friendly.</p>
-        </article>
+    <section class="experience" aria-labelledby="exp-title">
+      <div class="shell block">
+        <h2 id="exp-title" data-reveal>Experience snapshot</h2>
+        <div class="bio" data-reveal>
+          <img src="images/profile.png" alt="Portrait of Adriano Song" loading="lazy" width="176" height="176">
+          <p>With over a decade of software development experience—and ten years of specialized expertise in iOS—I help deliver cutting-edge client projects with seamless collaboration across US time zones (9–5 EST, PDT or PST). Based in Brazil, I bring both technical depth and flexible availability to global teams.</p>
+        </div>
+        <div class="grid cols-3">
+          <article data-reveal>
+            <svg class="icon" aria-hidden="true"><use href="#layers"/></svg>
+            <h3>Platforms & Focus</h3>
+            <p class="muted">iOS (SwiftUI, Combine, async/await), iPadOS, tvOS; modular architecture, design systems, accessibility, performance.</p>
+          </article>
+          <article data-reveal>
+            <svg class="icon" aria-hidden="true"><use href="#apps"/></svg>
+            <h3>Domains</h3>
+            <p class="muted">Banking & Fintech, Telco, Retail/Loyalty, Health, Insurance, Streaming. Enterprise‑grade reliability at scale.</p>
+          </article>
+          <article data-reveal>
+            <svg class="icon" aria-hidden="true"><use href="#people"/></svg>
+            <h3>Collaboration</h3>
+            <p class="muted">Brazil‑based with EST/PDT/PST overlap. Remote‑first communication, crisp documentation, async friendly.</p>
+          </article>
+        </div>
       </div>
     </section>
-    <section class="shell" id="recs" aria-labelledby="recs-title">
+
+    <section class="shell block" id="recs" aria-labelledby="recs-title">
       <h2 id="recs-title" data-reveal>Recommendations</h2>
-      <div class="grid cols-2">
-        <article class="card" data-reveal>
-          <h3 class="sr-only">Recommendation 4</h3>
-          <blockquote class="muted" cite="https://www.linkedin.com/in/andrevini/">
-            “Adriano has strong expertise in SwiftUI, data structures, and app architecture, and is also very comfortable working with UIKit. He is highly analytical, quick to identify root causes, and effective at resolving issues efficiently. What truly sets Adriano apart is his patience and ability to teach. He consistently helped improve the skills of those around him, and many teammates enjoyed working with him because of his clear explanations and supportive approach.”
-          </blockquote>
-          <p class="muted" style="margin-top:8px">— <strong>Yue Chang Hu</strong>, <br>iOS Lead Developer @Transdev North America • <a href="https://www.linkedin.com/in/xiaowoo/">LinkedIn</a></p>
-        </article>
-        <article class="card" data-reveal>
-          <h3 class="sr-only">Recommendation 3</h3>
-          <blockquote class="muted" cite="https://www.linkedin.com/in/alexasass/">
-            “Adriano is an incredible IOS Engineer. I have placed him with mulitple enterprise USA clients, and all are all impressed with his technical ability and character. We get great feedback saying that he is vocal with his managers, is always eager for a challange, and always willing to help where needed. Any team, across the globe, will be lucky to work with him.”
-          </blockquote>
-          <p class="muted" style="margin-top:8px">— <strong>Alexa Sass</strong>, <br>Senior tech recruiter @Insight Global • <a href="https://www.linkedin.com/in/alexasass/">LinkedIn</a></p>
-        </article>
-        <article class="card" data-reveal>
-          <h3 class="sr-only">Recommendation 1</h3>
-          <blockquote class="muted" cite="https://www.linkedin.com/in/anjana-satyamurthy/">
-            “Adriano is a highly skilled iOS developer with a deep understanding of architecture. He writes clean, efficient code and consistently delivers outstanding results. He played a crucial role in helping us build the Fox Local mobile app. I highly recommend him.”
-          </blockquote>
-          <p class="muted" style="margin-top:8px">— <strong>Anjana Satyamurphy</strong>, <br>Mobile Lead Developer @Fox • <a href="https://www.linkedin.com/in/anjana-satyamurthy/">LinkedIn</a></p>
-        </article>
-        <article class="card" data-reveal>
-          <h3 class="sr-only">Recommendation 2</h3>
-          <blockquote class="muted" cite="https://www.linkedin.com/in/rodrigofaria/">
-            “Song is a multi-skilled professional that can develop both in Android and iOS. I've had the pleasure to work with him for almost a year and during this time he was always quality driven and concerned about motivating the whole team.”
-          </blockquote>
-          <p class="muted" style="margin-top:8px">— <strong>Rodrigo Faria</strong>, <br>Development Director @Accenture • <a href="https://www.linkedin.com/in/rodrigofaria/">LinkedIn</a></p>
-        </article>
+      <div class="reviews" data-reveal>
+        <div class="authors" role="group" aria-label="Choose a recommendation" hidden></div>
+        <div class="quotes">
+          <article>
+            <h3 class="sr-only">Recommendation 4</h3>
+            <blockquote class="muted" cite="https://www.linkedin.com/in/andrevini/">
+              “Adriano has strong expertise in SwiftUI, data structures, and app architecture, and is also very comfortable working with UIKit. He is highly analytical, quick to identify root causes, and effective at resolving issues efficiently. What truly sets Adriano apart is his patience and ability to teach. He consistently helped improve the skills of those around him, and many teammates enjoyed working with him because of his clear explanations and supportive approach.”
+            </blockquote>
+            <p class="muted">— <strong>Yue Chang Hu</strong>, <br>iOS Lead Developer @Transdev North America • <a href="https://www.linkedin.com/in/xiaowoo/">LinkedIn <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></p>
+          </article>
+          <article>
+            <h3 class="sr-only">Recommendation 3</h3>
+            <blockquote class="muted" cite="https://www.linkedin.com/in/alexasass/">
+              “Adriano is an incredible IOS Engineer. I have placed him with mulitple enterprise USA clients, and all are all impressed with his technical ability and character. We get great feedback saying that he is vocal with his managers, is always eager for a challange, and always willing to help where needed. Any team, across the globe, will be lucky to work with him.”
+            </blockquote>
+            <p class="muted">— <strong>Alexa Sass</strong>, <br>Senior tech recruiter @Insight Global • <a href="https://www.linkedin.com/in/alexasass/">LinkedIn <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></p>
+          </article>
+          <article>
+            <h3 class="sr-only">Recommendation 1</h3>
+            <blockquote class="muted" cite="https://www.linkedin.com/in/anjana-satyamurthy/">
+              “Adriano is a highly skilled iOS developer with a deep understanding of architecture. He writes clean, efficient code and consistently delivers outstanding results. He played a crucial role in helping us build the Fox Local mobile app. I highly recommend him.”
+            </blockquote>
+            <p class="muted">— <strong>Anjana Satyamurphy</strong>, <br>Mobile Lead Developer @Fox • <a href="https://www.linkedin.com/in/anjana-satyamurthy/">LinkedIn <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></p>
+          </article>
+          <article>
+            <h3 class="sr-only">Recommendation 2</h3>
+            <blockquote class="muted" cite="https://www.linkedin.com/in/rodrigofaria/">
+              “Song is a multi-skilled professional that can develop both in Android and iOS. I've had the pleasure to work with him for almost a year and during this time he was always quality driven and concerned about motivating the whole team.”
+            </blockquote>
+            <p class="muted">— <strong>Rodrigo Faria</strong>, <br>Development Director @Accenture • <a href="https://www.linkedin.com/in/rodrigofaria/">LinkedIn <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="shell" id="community" aria-labelledby="community-title">
+    <section class="shell block" id="community" aria-labelledby="community-title">
       <h2 id="community-title" data-reveal>Community</h2>
-      <div class="grid cols-2">
+      <div class="grid community">
         <article class="card" data-reveal>
           <h3>NSFlow — Brazilian iOS Community</h3>
           <p class="muted">Co‑creator of a welcoming space where hundreds of engineers learn, share, and grow through content, events, and collaboration.</p>
-          <p><a href="https://br.linkedin.com/in/adriano-song-b5141624">Ask me about speaking, mentoring, or partnerships</a></p>
+          <p><a href="https://br.linkedin.com/in/adriano-song-b5141624">Ask me about speaking, mentoring, or partnerships <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></p>
         </article>
         <article class="card" data-reveal>
           <h3>What I value</h3>
@@ -134,7 +189,7 @@
       </div>
     </section>
 
-    <section class="shell" aria-labelledby="timeline-title">
+    <section class="shell block path" aria-labelledby="timeline-title">
       <h2 id="timeline-title" data-reveal>Path so far</h2>
       <div class="timeline" aria-label="timeline">
         <div class="t-item" data-reveal>
@@ -146,10 +201,10 @@
         <div class="t-item" data-reveal>
           <strong>2016 →</strong> Started transition to iOS; telco, banking, retail, health. Lead features & modernize stacks - Brazil.
         </div>
-        <div class="t-item" data-reveal>  
+        <div class="t-item" data-reveal>
           <strong>2019 →</strong> First international iOS project; Planned Parenthood: Spot On Period Tracker - USA.
         </div>
-        <div class="t-item" data-reveal>  
+        <div class="t-item" data-reveal>
           <strong>2020 →</strong> NSFlow iOS community created.
         </div>
         <div class="t-item" data-reveal>
@@ -158,62 +213,29 @@
       </div>
     </section>
 
-    <section class="shell" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title" data-reveal>Let’s build something great together!</h2>
-      <div class="grid cols-2">
-        <aside class="card" data-reveal>
-          <h3>Elsewhere</h3>
-          <p class="muted">São Paulo, Brazil · EST/PDT/PST compatible</p>
-          <p><a href="mailto:adrianosong@hotmail.com">adrianosong@hotmail.com</a><br>
-             <a href="https://github.com/AdrianoSong">GitHub</a> ·
-             <a href="https://twitter.com/songAdriano">Twitter</a> ·
-             <a href="https://br.linkedin.com/in/adriano-song-b5141624">LinkedIn</a></p>
-          <p class="muted">Resume available on request.</p>
-        </aside>
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="shell block">
+        <h2 id="contact-title" data-reveal>Let’s build something great together!</h2>
+        <div class="details">
+          <aside data-reveal>
+            <h3>Elsewhere</h3>
+            <p class="muted">São Paulo, Brazil · EST/PDT/PST compatible</p>
+            <p><a href="mailto:adrianosong@hotmail.com">adrianosong@hotmail.com <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a><br>
+               <a href="https://github.com/AdrianoSong">GitHub</a> ·
+               <a href="https://twitter.com/songAdriano">Twitter</a> ·
+               <a href="https://br.linkedin.com/in/adriano-song-b5141624">LinkedIn</a></p>
+            <p class="muted">Resume available on request.</p>
+          </aside>
+        </div>
       </div>
     </section>
   </main>
-
   <footer>
-    <div class="shell">"Never give up. Today is hard, tomorrow will be worse, but the day after tomorrow will be sunshine." — Ma, Jack <br><br> © <span id="year"></span> Adriano Song </div>
+    <div class="shell">
+      <p>"Never give up. Today is hard, tomorrow will be worse, but the day after tomorrow will be sunshine." — Ma, Jack</p>
+      <span>© <span id="year"></span> Adriano Song</span>
+      <a href="#about" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+    </div>
   </footer>
-
-  <script>
-    // Only prepare offscreen elements. Content already in view never flashes.
-    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      const reveal = new IntersectionObserver(entries => {
-        for (const entry of entries) {
-          if (entry.isIntersecting) {
-            entry.target.classList.remove('awaiting-reveal');
-            reveal.unobserve(entry.target);
-          }
-        }
-      }, { rootMargin: '0px 0px 32px', threshold: 0 });
-      for (const element of document.querySelectorAll('[data-reveal]')) {
-        if (element.getBoundingClientRect().top >= innerHeight) {
-          element.classList.add('awaiting-reveal');
-          reveal.observe(element);
-        }
-      }
-    }
-
-    // Sticky nav highlight
-    const sections = [...document.querySelectorAll('main section[id]')];
-    const navLinks = [...document.querySelectorAll('header nav a')];
-    const highlight = () => {
-      let current = sections[0].id;
-      for(const s of sections){
-        const rect = s.getBoundingClientRect();
-        if(rect.top <= 120 && rect.bottom >= 120){ current = s.id; break; }
-      }
-      navLinks.forEach(a=> a.setAttribute('aria-current', a.getAttribute('href') === '#' + current ? 'true' : 'false'));
-    };
-    document.addEventListener('scroll', highlight, {passive:true});
-    window.addEventListener('load', highlight);
-
-    // Year
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
-  <script src="assets/cinematic.js"></script>
 </body>
 </html>
